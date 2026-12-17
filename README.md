@@ -1,7 +1,6 @@
-# royalkai-dimmed
+# Royalkai-dimmed
 modified version of monokai dimmed black, turned blacker and purple.
 =======
-# Royalkai Dimmed
 
 Royalkai Dimmed is a black and purple theme for VS Code, edited from **Monokai Dimmed Black**. It replaces the orange accents with purple and darkens the remaining grey borders, hover states and selections.
 
