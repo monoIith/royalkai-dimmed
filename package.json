@@ -1,0 +1,23 @@
+{
+  "name": "royalkai-dimmed",
+  "displayName": "Royalkai Dimmed",
+  "description": "Monokai Dimmed syntax with pure black backgrounds and purple accents. Edited from Monokai Dimmed Black.",
+  "version": "1.0.0",
+  "publisher": "personal-themes",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Royalkai Dimmed",
+        "uiTheme": "vs-dark",
+        "path": "./themes/royalkai-dimmed.json"
+      }
+    ]
+  }
+}
